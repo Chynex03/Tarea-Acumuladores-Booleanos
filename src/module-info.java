@@ -1,0 +1,9 @@
+/**
+ * 
+ */
+/**
+ * 
+ */
+module tareaAcumuladores {
+	requires junit;
+}
